@@ -1,0 +1,55 @@
+﻿  PR 7.cpp
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(66,1): error C3873: "0x2800": этот символ недопустим как первый символ идентификатора
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(66,1): error C3872: 0x2864: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(66,1): error C3872: 0x2823: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(66,1): error C3872: 0x285c: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(66,1): error C3872: 0x2819: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(66,1): error C3872: 0x28a4: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(66,1): error C3872: 0x280b: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(66,1): error C3872: 0x28e4: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(66,1): error C3872: 0x2800: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(67,1): error C3873: "0x2840": этот символ недопустим как первый символ идентификатора
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(67,1): error C3872: 0x286f: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(67,1): error C3872: 0x2800: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(67,1): error C3872: 0x2840: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(67,1): error C3872: 0x2880: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(67,1): error C3872: 0x2813: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(67,1): error C3872: 0x28d4: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(67,1): error C3872: 0x28c0: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3873: "0x28ff": этот символ недопустим как первый символ идентификатора
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3872: 0x2800: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3872: 0x2808: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3872: 0x2881: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3872: 0x28c0: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3872: 0x2848: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3872: 0x2801: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3872: 0x2809: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3872: 0x2823: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3872: 0x2836: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3872: 0x2886: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3872: 0x28f5: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3872: 0x2829: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(68,1): error C3872: 0x2846: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(66,1): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(67,1): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "⡀⡯⠀⡀⠀⢀⠀⠀⠀⠓⣔⢀⠀⠀⠀⠀⣀⢀⠀"
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(69,1): error C3873: "0x28ff": этот символ недопустим как первый символ идентификатора
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(69,1): error C3872: 0x2800: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(69,1): error C3872: 0x2886: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(69,1): error C3872: 0x28f8: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(69,1): error C3872: 0x28cf: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(69,1): error C3872: 0x28c0: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(69,1): error C3872: 0x2872: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(69,1): error C3872: 0x2804: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(69,1): error C3872: 0x2810: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(69,1): error C3872: 0x2808: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(69,1): error C3872: 0x2809: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(69,1): error C3872: 0x2880: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(69,1): error C3872: 0x2847: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(70,1): error C3873: "0x28ff": этот символ недопустим как первый символ идентификатора
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(70,1): error C3872: 0x2800: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(70,1): error C3872: 0x2809: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(70,1): error C3872: 0x2880: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(70,1): error C3872: 0x2847: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(71,1): error C3873: "0x28ff": этот символ недопустим как первый символ идентификатора
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(71,1): error C3872: 0x2800: этот символ невозможно использовать в идентификаторе
+C:\Users\xarko\source\repos\PR 7\PR 7\PR 7.cpp(71,1): error C1003: число ошибок превышает 100; остановка компиляции
